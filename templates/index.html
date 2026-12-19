@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Testing System</title>
+  <link rel="stylesheet" href="{% static 'src/style.css' %}" />
+  <!-- React via CDN; JSX components in frontend/src are transpiled by Babel standalone. -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="{% static 'src/api.js' %}"></script>
+  <script type="text/babel" src="{% static 'src/components/AuthForm.jsx' %}"></script>
+  <script type="text/babel" src="{% static 'src/components/QuizList.jsx' %}"></script>
+  <script type="text/babel" src="{% static 'src/components/QuizPlayer.jsx' %}"></script>
+  <script type="text/babel" src="{% static 'src/components/Results.jsx' %}"></script>
+  <script type="text/babel" src="{% static 'src/app.jsx' %}"></script>
+</body>
+</html>
